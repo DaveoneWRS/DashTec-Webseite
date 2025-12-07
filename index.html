@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DashTec | Ihr Partner für die digitale Zukunft</title>
+    <meta name="description"
+        content="DashTec - Ihr IT-Systemhaus in Hamburg. Professionelle Managed Services, Cloud-Lösungen, IT-Security und Beratung für den Mittelstand.">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@500;700&display=swap"
+        rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" type="image/png" href="favicon.png">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="container header-content">
+            <a href="#" class="logo"><img src="assets/logo/logo-clean.png" alt="DashTec Logo"></a>
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="#services">Lösungen</a></li>
+                    <li><a href="#portfolio">Produkte</a></li>
+                    <li><a href="#about">Über Uns</a></li>
+                    <li><a href="#contact">Kontakt</a></li>
+                </ul>
+            </nav>
+            <a href="#contact" class="btn btn-primary header-btn">Beratung anfordern</a>
+            <button class="mobile-menu-btn" aria-label="Menü öffnen">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="container hero-content">
+                <div class="hero-text">
+                    <span class="badge">IT-Systemhaus Hamburg</span>
+                    <h1>IT-Exzellenz für den <span class="gradient-text">Mittelstand</span></h1>
+                    <p>Maßgeschneiderte IT-Strategien, die Ihr Unternehmen voranbringen. Von Cloud-Transformation bis
+                        Cyber-Security – wir sichern Ihren digitalen Erfolg mit hanseatischer Verlässlichkeit.</p>
+                    <div class="hero-buttons">
+                        <a href="#contact" class="btn btn-primary">Jetzt starten</a>
+                        <a href="#services" class="btn btn-secondary">Unsere Services</a>
+                    </div>
+                    <div class="trust-signals">
+                        <div class="trust-item"><i class="fas fa-check-circle"></i> 24/7 Support</div>
+                        <div class="trust-item"><i class="fas fa-check-circle"></i> Experten-Team</div>
+                        <div class="trust-item"><i class="fas fa-check-circle"></i> Persönlicher Ansprechpartner</div>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="abstract-shape"></div>
+                    <div class="hero-image-container">
+                        <img src="hero-bg.png" alt="Futuristic Tech Background">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="services">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Unsere <span class="highlight">Lösungen</span></h2>
+                    <p>Ganzheitliche IT-Konzepte für den modernen Mittelstand.</p>
+                </div>
+                <div class="services-grid">
+                    <!-- Service 1: Managed Services -->
+                    <div class="service-card">
+                        <div class="icon-box">
+                            <i class="fas fa-server"></i>
+                        </div>
+                        <h3>Managed Services</h3>
+                        <p>Proaktive IT-Betreuung für maximale Ausfallsicherheit. Wir überwachen Ihre Systeme rund um
+                            die Uhr und beheben Probleme, bevor sie Ihren Betrieb stören.</p>
+                        <ul class="service-list">
+                            <li>Server & Client Management</li>
+                            <li>Patch Management</li>
+                            <li>24/7 Real-time Monitoring</li>
+                        </ul>
+                    </div>
+                    <!-- Service 2: Cloud Solutions -->
+                    <div class="service-card">
+                        <div class="icon-box">
+                            <i class="fas fa-cloud"></i>
+                        </div>
+                        <h3>Cloud Solutions</h3>
+                        <p>Skalierbare Cloud-Architekturen für agiles Arbeiten. Ob Migration oder Hybrid-Cloud – wir
+                            gestalten Ihre digitale Infrastruktur zukunftssicher und effizient.</p>
+                        <div class="image-wrapper">
+                            <img src="team_cloud.png" alt="DashTec Team Cloud Collaboration">
+                        </div>
+                    </div>
+                    <!-- Service 3: Software Development -->
+                    <div class="service-card">
+                        <div class="icon-box">
+                            <i class="fas fa-code"></i>
+                        </div>
+                        <h3>Software Engineering</h3>
+                        <p>Individuelle Softwarelösungen, die Ihre Prozesse beschleunigen. Von der Web-App bis zur
+                            komplexen Schnittstellen-Integration – wir entwickeln Code, der wirkt.</p>
+                        <ul class="service-list">
+                            <li>Web-Applikationen</li>
+                            <li>Schnittstellen-Entwicklung</li>
+                            <li>Automatisierung</li>
+                        </ul>
+                    </div>
+                    <!-- Service 4: DGUV V3 -->
+                    <div class="service-card">
+                        <div class="icon-box">
+                            <i class="fas fa-bolt"></i>
+                        </div>
+                        <h3>DGUV V3 Prüfung</h3>
+                        <p>Rechtssichere Prüfung Ihrer elektrischen Betriebsmittel und Anlagen nach DGUV Vorschrift 3
+                            (ehem. BGV A3). Wir sorgen für Sicherheit und Compliance.</p>
+                        <ul class="service-list">
+                            <li>Ortsveränderliche Geräte</li>
+                            <li>Ortsfeste Anlagen</li>
+                            <li>Rechtssichere Dokumentation</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Portfolio Section -->
+        <section id="portfolio" class="portfolio">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Unsere <span class="highlight">Produkte</span></h2>
+                    <p>Innovative Softwarelösungen aus eigener Entwicklung.</p>
+                </div>
+
+                <!-- Project 1: Scholar -->
+                <div class="portfolio-item">
+                    <div class="portfolio-content">
+                        <span class="badge">Schulverwaltung</span>
+                        <h3>Scholar</h3>
+                        <p>Die All-in-One Lösung für moderne Schulverwaltung. Von der Schülerakte bis zur
+                            Zeugniserstellung – Scholar digitalisiert und vereinfacht alle schulischen Prozesse.</p>
+                        <ul class="portfolio-list">
+                            <li><i class="fas fa-check"></i> Digitale Schülerakte & Notenverwaltung</li>
+                            <li><i class="fas fa-check"></i> Bibliotheks- & Lernmittelverwaltung</li>
+                            <li><i class="fas fa-check"></i> Elternportal & App-Integration</li>
+                        </ul>
+                    </div>
+                    <div class="portfolio-image">
+                        <img src="scholar_ui.png" alt="Scholar Dashboard">
+                    </div>
+                </div>
+
+                <!-- Project 2: ServerWatch -->
+                <div class="portfolio-item reverse">
+                    <div class="portfolio-content">
+                        <span class="badge">Monitoring</span>
+                        <h3>ServerWatch</h3>
+                        <p>Behalten Sie Ihre Infrastruktur im Blick. ServerWatch bietet Echtzeit-Monitoring für Server
+                            und Webseiten mit sofortiger Alarmierung bei Ausfällen.</p>
+                        <ul class="portfolio-list">
+                            <li><i class="fas fa-check"></i> Multi-Protokoll Monitoring (HTTP, Ping, Port)</li>
+                            <li><i class="fas fa-check"></i> Echtzeit-Dashboard & Status-Pages</li>
+                            <li><i class="fas fa-check"></i> Automatische Benachrichtigungen</li>
+                        </ul>
+                    </div>
+                    <div class="portfolio-image">
+                        <img src="serverwatch_ui_pixelated.png" alt="ServerWatch Dashboard">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Process Section -->
+        <section class="process">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Unser <span class="highlight">Prozess</span></h2>
+                    <p>Der Weg zu Ihrer maßgeschneiderten IT-Lösung.</p>
+                </div>
+                <div class="process-grid">
+                    <div class="process-step">
+                        <div class="step-number">01</div>
+                        <h3>Analyse</h3>
+                        <p>Wir analysieren Ihre bestehende Infrastruktur und identifizieren Optimierungspotenziale.</p>
+                    </div>
+                    <div class="process-step">
+                        <div class="step-number">02</div>
+                        <h3>Strategie</h3>
+                        <p>Entwicklung eines maßgeschneiderten Konzepts, das perfekt auf Ihre Bedürfnisse zugeschnitten
+                            ist.</p>
+                    </div>
+                    <div class="process-step">
+                        <div class="step-number">03</div>
+                        <h3>Umsetzung</h3>
+                        <p>Professionelle Implementierung der Lösungen mit minimaler Beeinträchtigung Ihres Betriebs.
+                        </p>
+                    </div>
+                    <div class="process-step">
+                        <div class="step-number">04</div>
+                        <h3>Betreuung</h3>
+                        <p>Kontinuierlicher Support und Wartung, damit Ihre IT auch morgen noch sicher läuft.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about">
+            <div class="container">
+                <div class="about-content">
+                    <div class="about-text">
+                        <h2>Ihr strategischer Partner für die <span class="highlight">digitale
+                                Ära</span></h2>
+                        <p>DashTec steht für technologische Kompetenz gepaart mit persönlichem
+                            Engagement. Gegründet mit
+                            der Vision, komplexe IT-Herausforderungen in klare Wettbewerbsvorteile
+                            zu verwandeln,
+                            begleiten wir Unternehmen auf ihrem Weg in die digitale Zukunft.</p>
+                        <p>Wir verstehen uns nicht als externer Dienstleister, sondern als Teil
+                            Ihres Teams. Unser
+                            Anspruch: Lösungen zu schaffen, die nicht nur funktionieren, sondern
+                            begeistern.</p>
+                        <div class="stats-grid">
+                            <div class="stat-item">
+                                <span class="stat-number">10+</span>
+                                <span class="stat-label">Jahre Erfahrung</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-number">50+</span>
+                                <span class="stat-label">Projekte</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about-image">
+                        <img src="company_vehicle.png" alt="DashTec Firmenfahrzeug"
+                            style="border-radius: var(--border-radius); box-shadow: var(--shadow-lg);">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="cta-section">
+            <div class="container">
+                <h2>Starten Sie Ihre digitale Transformation</h2>
+                <p>Lassen Sie uns gemeinsam herausfinden, wie wir Ihre IT-Infrastruktur optimieren
+                    können.</p>
+                <a href="#contact" class="btn btn-primary">Jetzt Erstgespräch vereinbaren</a>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Kontaktieren Sie <span class="highlight">uns</span></h2>
+                    <p>Wir freuen uns auf Ihre Anfrage.</p>
+                </div>
+                <div class="contact-wrapper">
+                    <div class="contact-info">
+
+                        <div class="info-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h4>Anschrift</h4>
+                                <p>Bergsiedlung 8<br>21039 Escheburg</p>
+                            </div>
+                        </div>
+
+                        <div class="info-item">
+                            <i class="fas fa-phone-alt"></i>
+                            <div>
+                                <h4>Telefon</h4>
+                                <p><a href="tel:04152135015">04152 13 50 15</a></p>
+                                <small>Mo-Fr: 08:00 - 17:00 Uhr</small>
+                            </div>
+                        </div>
+
+                        <div class="info-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h4>E-Mail</h4>
+                                <p><span id="contact-email-index"></span></p>
+                                <script>
+                                    (function () {
+                                        var user = "info";
+                                        var domain = "dashtec.de";
+                                        var email = user + "@" + domain;
+                                        var container = document.getElementById("contact-email-index");
+                                        var link = document.createElement("a");
+                                        link.href = "mailto:" + email;
+                                        link.textContent = email;
+                                        container.appendChild(link);
+                                    })();
+                                </script>
+                                <noscript>info [at] dashtec [dot] de</noscript>
+                            </div>
+                        </div>
+                    </div>
+
+                    <form class="contact-form" id="contactForm" action="https://api.web3forms.com/submit" method="POST">
+                        <!-- Web3Forms Access Key - WICHTIG: Ersetzen Sie YOUR_ACCESS_KEY_HERE mit Ihrem Key von web3forms.com -->
+                        <input type="hidden" name="access_key" value="4b761e34-328d-457c-9778-580fc445fb63">
+                        <!-- Optionale Einstellungen -->
+                        <input type="hidden" name="subject" value="Neue Anfrage über dashtec.de">
+                        <input type="hidden" name="from_name" value="DashTec Webseite">
+                        <input type="hidden" name="redirect" value="https://dashtec.de/?success=true">
+                        <!-- Honeypot Spam Protection -->
+                        <input type="checkbox" name="botcheck" class="hidden" style="display: none;">
+
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" name="name" required placeholder="Ihr Name">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">E-Mail</label>
+                            <input type="email" id="email" name="email" required placeholder="Ihre E-Mail Adresse">
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Nachricht</label>
+                            <textarea id="message" name="message" rows="5" required
+                                placeholder="Wie können wir Ihnen helfen?"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">Nachricht senden</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-col">
+                <a href="#" class="logo footer-logo"><img src="assets/logo/logo-clean.png" alt="DashTec Logo"></a>
+                <p>Ihr zuverlässiger IT-Partner für Hamburg und Umgebung.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Rechtliches</h4>
+                <ul>
+                    <li><a href="impressum.html">Impressum</a></li>
+                    <li><a href="datenschutz.html">Datenschutz</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; <span id="current-year">2024</span> DashTec. Alle Rechte vorbehalten.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
