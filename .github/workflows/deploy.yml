@@ -18,4 +18,5 @@ jobs:
           script: |
             git config --global --add safe.directory /home/dashtec/htdocs/dashtec.de
             cd /home/dashtec/htdocs/dashtec.de
-            git pull origin main
+            git fetch origin
+            git reset --hard origin/main
