@@ -16,5 +16,6 @@ jobs:
           username: dashtec
           key: ${{ secrets.SSH_PRIVATE_KEY }}
           script: |
+            git config --global --add safe.directory /home/dashtec/htdocs/dashtec.de
             cd /home/dashtec/htdocs/dashtec.de
             git pull origin main
