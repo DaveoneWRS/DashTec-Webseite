@@ -11,6 +11,7 @@
     --color-text:         #0f172a;
     --color-muted:        #64748b;
     --color-subtle:       #94a3b8;
+    --color-accent-dark:  #1d4ed8;
 
     --font-body: 'Inter', system-ui, sans-serif;
     --container-width: 1200px;
@@ -137,7 +138,7 @@ p {
 }
 
 .header-btn:hover {
-    background: #1d4ed8;
+    background: var(--color-accent-dark);
 }
 
 .mobile-menu-btn {
@@ -251,7 +252,7 @@ p {
 }
 
 .btn-primary:hover {
-    background: #1d4ed8;
+    background: var(--color-accent-dark);
     color: var(--color-white);
 }
 
@@ -262,6 +263,12 @@ p {
 }
 
 .btn-ghost:hover { color: var(--color-white); }
+
+.btn:focus-visible,
+.header-btn:focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 3px;
+}
 
 .btn-block { width: 100%; justify-content: center; }
 
@@ -414,7 +421,7 @@ p {
     gap: 4px;
 }
 
-.portfolio-link:hover { color: #1d4ed8; }
+.portfolio-link:hover { color: var(--color-accent-dark); }
 
 .portfolio-image {
     border-radius: 10px;
