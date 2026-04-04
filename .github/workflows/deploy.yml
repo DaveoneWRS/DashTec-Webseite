@@ -1,0 +1,20 @@
+name: Deploy to dashtec.de
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Deploy via SSH
+        uses: appleboy/ssh-action@v1.0.3
+        with:
+          host: 78.47.183.65
+          username: dashtec
+          key: ${{ secrets.SSH_PRIVATE_KEY }}
+          script: |
+            cd /home/dashtec/htdocs/dashtec.de
+            git pull origin main
