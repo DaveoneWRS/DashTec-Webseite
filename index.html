@@ -152,6 +152,7 @@
                             <li><i class="fas fa-check"></i> Bibliotheks- & Lernmittelverwaltung</li>
                             <li><i class="fas fa-check"></i> Elternportal & App-Integration</li>
                         </ul>
+                        <a href="https://scholar.schule" target="_blank" rel="noopener" class="btn btn-secondary" style="margin-top: 1.5rem; display: inline-block;">Mehr erfahren &rarr;</a>
                     </div>
                     <div class="portfolio-image">
                         <img src="scholar_ui.png" alt="Scholar Dashboard">
@@ -306,15 +307,11 @@
                         </div>
                     </div>
 
-                    <form class="contact-form" id="contactForm" action="https://api.web3forms.com/submit" method="POST">
-                        <!-- Web3Forms Access Key - WICHTIG: Ersetzen Sie YOUR_ACCESS_KEY_HERE mit Ihrem Key von web3forms.com -->
-                        <input type="hidden" name="access_key" value="4b761e34-328d-457c-9778-580fc445fb63">
-                        <!-- Optionale Einstellungen -->
-                        <input type="hidden" name="subject" value="Neue Anfrage über dashtec.de">
-                        <input type="hidden" name="from_name" value="DashTec Webseite">
-                        <input type="hidden" name="redirect" value="https://dashtec.de/?success=true">
+                    <form class="contact-form" id="contactForm" action="https://formspree.io/f/mkoppbro" method="POST"
+                        onsubmit="event.preventDefault(); submitContactForm(this)">
+                        <input type="hidden" name="_subject" value="Neue Anfrage über dashtec.de">
                         <!-- Honeypot Spam Protection -->
-                        <input type="checkbox" name="botcheck" class="hidden" style="display: none;">
+                        <input type="text" name="_gotcha" style="display: none;" tabindex="-1" autocomplete="off">
 
                         <div class="form-group">
                             <label for="name">Name</label>

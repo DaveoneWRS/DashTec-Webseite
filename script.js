@@ -85,54 +85,54 @@ document.addEventListener('DOMContentLoaded', () => {
         observer.observe(el);
     });
 
-    // Form Submission Handler - Web3Forms
-    const form = document.getElementById('contactForm');
-    if (form) {
-        form.addEventListener('submit', async (e) => {
-            e.preventDefault();
-            const btn = form.querySelector('button');
-            const originalText = btn.innerText;
-
-            btn.innerText = 'Wird gesendet...';
-            btn.disabled = true;
-
-            try {
-                const formData = new FormData(form);
-                const response = await fetch('https://api.web3forms.com/submit', {
-                    method: 'POST',
-                    body: formData
-                });
-
-                const result = await response.json();
-
-                if (result.success) {
-                    btn.innerText = '✓ Gesendet!';
-                    btn.style.background = '#10b981';
-                    form.reset();
-
-                    setTimeout(() => {
-                        btn.innerText = originalText;
-                        btn.style.background = '';
-                        btn.disabled = false;
-                    }, 3000);
-                } else {
-                    throw new Error('Fehler beim Senden');
-                }
-            } catch (error) {
-                btn.innerText = 'Fehler - Bitte erneut versuchen';
-                btn.style.background = '#ef4444';
-
-                setTimeout(() => {
-                    btn.innerText = originalText;
-                    btn.style.background = '';
-                    btn.disabled = false;
-                }, 3000);
-            }
-        });
-    }
     // Automatic Year Update
     const currentYearElement = document.getElementById('current-year');
     if (currentYearElement) {
         currentYearElement.textContent = new Date().getFullYear();
     }
 });
+
+// Formspree AJAX submission
+async function submitContactForm(formEl) {
+    const btn = formEl.querySelector('[type="submit"]');
+    const origText = btn ? btn.textContent : '';
+    if (btn) {
+        btn.disabled = true;
+        btn.textContent = 'Wird gesendet…';
+    }
+
+    try {
+        const res = await fetch(formEl.action, {
+            method: 'POST',
+            body: new FormData(formEl),
+            headers: { Accept: 'application/json' }
+        });
+
+        if (res.ok) {
+            if (btn) {
+                btn.textContent = '✓ Gesendet!';
+                btn.style.background = '#10b981';
+            }
+            formEl.reset();
+            setTimeout(() => {
+                if (btn) {
+                    btn.textContent = origText;
+                    btn.style.background = '';
+                    btn.disabled = false;
+                }
+            }, 3000);
+        } else {
+            throw new Error();
+        }
+    } catch {
+        if (btn) {
+            btn.textContent = 'Fehler – Bitte erneut versuchen';
+            btn.style.background = '#ef4444';
+            setTimeout(() => {
+                btn.textContent = origText;
+                btn.style.background = '';
+                btn.disabled = false;
+            }, 3000);
+        }
+    }
+}
