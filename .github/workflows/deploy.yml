@@ -9,14 +9,8 @@ jobs:
   deploy:
     runs-on: ubuntu-latest
     steps:
-      - name: Deploy via SSH
-        uses: appleboy/ssh-action@v1.0.3
-        with:
-          host: 78.47.183.65
-          username: dashtec
-          key: ${{ secrets.SSH_PRIVATE_KEY }}
-          script: |
-            git config --global --add safe.directory /home/dashtec/htdocs/dashtec.de
-            cd /home/dashtec/htdocs/dashtec.de
-            git fetch origin
-            git reset --hard origin/main
+      - name: Trigger deploy webhook
+        run: |
+          curl --fail-with-body -sS -X POST \
+            -H "X-Deploy-Token: ${{ secrets.DEPLOY_TOKEN }}" \
+            https://dashtec.de/deploy.php
